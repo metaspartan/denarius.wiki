@@ -31,6 +31,7 @@ The current list of available start-up flags for Denarius is as follows:
 * `-bind`
 * `-tor`
 * `-txindex`
+* `-enableaccounts`
 * `-staking`
 
 More coming 📦 
