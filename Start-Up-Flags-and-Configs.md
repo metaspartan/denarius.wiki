@@ -1,14 +1,16 @@
-**A list of Denarius denariusd or Denarius-QT start up flags.**
+**Denarius Start-up Flags**
 
-You can use these while starting up a daemon or QT wallet with e.g.
+You can use these start-up flags while starting up a daemon (denariusd) or QT wallet (Denarius.exe) with e.g.
 
-* `./denariusd -litemode`
+* `./denariusd -litemode or Denarius.exe -litemode`
 
 You can also input these into your denarius.conf file located in your [Denarius Data Directory](https://github.com/carsenk/denarius/wiki/Data-Directory), in the format of e.g.:
 
 * `addnode=<nodeipgoeshere>`
 * `listen=1`
 * `litemode=1`
+
+The current list of available start-up flags for Denarius is as follows:
 
 * `-datadir`
 * `-rescan`
