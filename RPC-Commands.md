@@ -92,7 +92,7 @@ Regular P2P Port: **33339**
 * `getpoolinfo`
 * `darksend`
 * `spork`
-* `masternode`
+* `masternode` `list(active,vin,pubkey,lastseen,activeseconds,rank,protocol)|status|count|list-conf|start|stop|start-many|start-alias`
 * `denominate`
 * `resetrichlist`
 * `updaterichlist`
