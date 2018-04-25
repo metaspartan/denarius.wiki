@@ -2,7 +2,7 @@
 
 You can use these start-up flags while starting up a daemon (denariusd) or QT wallet (Denarius.exe) with e.g.
 
-* `./denariusd -litemode or Denarius.exe -litemode`
+* `./denariusd -testnet or Denarius.exe -testnet`
 
 You can also input these into your denarius.conf file located in your [Denarius Data Directory](https://github.com/carsenk/denarius/wiki/Data-Directory), in the format of e.g.:
 
@@ -17,7 +17,6 @@ The current list of available start-up flags for Denarius is as follows:
 * `-reindex`
 * `-reindexaddr`
 * `-testnet`
-* `-litemode`
 * `-masternode`
 * `-addnode`
 * `-server`
