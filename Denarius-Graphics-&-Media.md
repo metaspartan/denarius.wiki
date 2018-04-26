@@ -12,6 +12,7 @@ Denarius Graphics & Media that is free for use by anyone!
 
 Animated GIFs -
 ![](https://i.imgur.com/YQSBj0Z.gif)
+![](https://i.imgur.com/EJeXLVL.gif)
 ![](https://i.imgur.com/Q1tLIuk.gif)
 ![](https://i.imgur.com/zFEgpsK.gif)
 ![](https://i.imgur.com/pEdYPtd.gif)
