@@ -6,9 +6,12 @@ Denarius Graphics & Media that is free for use by anyone!
 
 ![](https://i.imgur.com/WKgo0K4.jpg)
 
-![](https://www.youtube.com/watch?v=Z1T1q4Nm5uk)
+[https://www.youtube.com/watch?v=Z1T1q4Nm5uk](https://www.youtube.com/watch?v=Z1T1q4Nm5uk)
+
+[https://www.youtube.com/watch?v=BMSe7Kc6Km0](https://www.youtube.com/watch?v=BMSe7Kc6Km0)
 
 Animated GIFs -
+![](https://i.imgur.com/YQSBj0Z.gif)
 ![](https://i.imgur.com/Q1tLIuk.gif)
 ![](https://i.imgur.com/zFEgpsK.gif)
 ![](https://i.imgur.com/pEdYPtd.gif)
