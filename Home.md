@@ -3,7 +3,7 @@
 * Official Website: [https://denarius.io](https://denarius.io)
 * Official Forums: [https://denariustalk.org](https://denariustalk.org)
 * Official Discord Chat: [https://discord.gg/mDTM3JN](https://discord.gg/mDTM3JN)
-* Denarius Explorer: [https://denariusexplorer.org](https://denariusexplorer.org)
+* Denarius CoinExplorer.net: [https://www.coinexplorer.net/DNR](https://www.coinexplorer.net/DNR)
 * Denarius Explorer #2: [https://chainz.cryptoid.info/dnr/](https://chainz.cryptoid.info/dnr/)
 * Denarius Statistics: [https://denarius.host](https://denarius.host)
 
