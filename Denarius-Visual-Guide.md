@@ -1,6 +1,6 @@
-Denarius Visual Guide
+# Denarius Visual Guide
 
-Download the full .zip with all fonts/colors/PSDs from here: https://github.com/carsenk/denarius/releases/download/v2.5.2/DNR.VISUAL.GUIDE.V1.zip
+**Download the full .zip with all fonts/colors/PSDs from here: **https://github.com/carsenk/denarius/releases/download/v2.5.2/DNR.VISUAL.GUIDE.V1.zip
 
 ![](https://i.imgur.com/lnrspfP.jpg)
 
