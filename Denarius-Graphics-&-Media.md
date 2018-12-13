@@ -6,6 +6,16 @@ Denarius Graphics & Media that is free for use by anyone!
 
 ![](https://i.imgur.com/WKgo0K4.jpg)
 
+![](https://i.imgur.com/gOexeww.jpg)
+
+![](https://i.imgur.com/DbYSRdl.png)
+
+![](https://i.imgur.com/DbYSRdl.png)
+
+![](https://i.imgur.com/Oewvit9.png)
+
+![](https://i.imgur.com/Seuz8o3.png)
+
 [https://www.youtube.com/watch?v=Z1T1q4Nm5uk](https://www.youtube.com/watch?v=Z1T1q4Nm5uk)
 
 [https://www.youtube.com/watch?v=BMSe7Kc6Km0](https://www.youtube.com/watch?v=BMSe7Kc6Km0)
