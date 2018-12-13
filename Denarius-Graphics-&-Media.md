@@ -10,8 +10,6 @@ Denarius Graphics & Media that is free for use by anyone!
 
 ![](https://i.imgur.com/DbYSRdl.png)
 
-![](https://i.imgur.com/DbYSRdl.png)
-
 ![](https://i.imgur.com/Oewvit9.png)
 
 ![](https://i.imgur.com/Seuz8o3.png)
