@@ -1,4 +1,4 @@
-# Denarius [DNR] Visual Guide
+# Denarius [D] Visual Guide
 
 **Download the full .zip with all fonts/colors/PSDs from here:**
 https://github.com/carsenk/denarius/releases/download/v2.5.2/DNR.VISUAL.GUIDE.V1.zip
