@@ -1,1 +1,1 @@
-Join our Discord chat for more discussion/help on Denarius: [https://discord.gg/mDTM3JN](https://discord.gg/mDTM3JN)
+Join our Discord chat for more discussion/help on Denarius: [https://discord.gg/UPpQy3n](https://discord.gg/UPpQy3n)
