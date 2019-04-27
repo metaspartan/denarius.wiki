@@ -2,21 +2,16 @@
 
 * Official Website: [https://denarius.io](https://denarius.io)
 * Official Forums: [https://denariustalk.org](https://denariustalk.org)
-* Official Discord Chat: [https://discord.gg/mDTM3JN](https://discord.gg/mDTM3JN)
-* Denarius CoinExplorer.net: [https://www.coinexplorer.net/DNR](https://www.coinexplorer.net/DNR)
-* Denarius Explorer #2: [https://chainz.cryptoid.info/dnr/](https://chainz.cryptoid.info/dnr/)
+* Official Discord Chat: [https://discord.gg/UPpQy3n](https://discord.gg/UPpQy3n)
+* Denarius CoinExplorer.net: [https://www.coinexplorer.net/D](https://www.coinexplorer.net/D)
+* Denarius Explorer #2: [https://chainz.cryptoid.info/d/](https://chainz.cryptoid.info/d/)
 * Denarius Statistics: [https://denarius.host](https://denarius.host)
 
 * Coinomi SPV Android Wallet: [https://coinomi.com](https://coinomi.com)
 * BIP39 D Tool: [https://iancoleman.io/bip39/](https://iancoleman.io/bip39/)
+* Denarius Minikey Generator and Converter Tool: [https://carsenk.github.io](https://carsenk.github.io)
 
-BarterDEX (Atomic Swaps) Decentralized Exchange Download: [https://github.com/KomodoPlatform/BarterDEX/releases](https://github.com/KomodoPlatform/BarterDEX/releases)
-
-Agama SPV D Multi-Wallet (Links to latest builds)
-
-* Windows: [https://artifacts.supernet.org/latest/installer_windows.html](https://artifacts.supernet.org/latest/installer_windows.html)
-* macOS: [https://artifacts.supernet.org/latest/installer_osx.html](https://artifacts.supernet.org/latest/installer_osx.html)
-* Linux: [https://artifacts.supernet.org/latest/installer_linux.html](https://artifacts.supernet.org/latest/installer_linux.html)
+HyperDEX (Atomic Swaps) Decentralized Exchange Download: [https://github.com/atomiclabs/hyperdex](https://github.com/atomiclabs/hyperdex)
 
 
 
