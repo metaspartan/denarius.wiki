@@ -2,8 +2,8 @@
 
 You can interface with Denarius via JSON RPC, you must utilize the -enableaccounts (Accounting API) flag to access some commands. This is a full list of all JSON RPC Commands as of wallet v2.5.0.0.
 
-RPC Port: **32339**
-Regular P2P Port: **33339**
+RPC Port: **32369**
+Regular P2P Port: **33369**
 
 * `help`
 * `stop`
