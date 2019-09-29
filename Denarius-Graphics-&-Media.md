@@ -1,5 +1,7 @@
 Denarius Graphics & Media that is free for use by anyone!
 
+![](https://media1.tenor.com/images/daa3791d68558dac3d826d59c5450182/tenor.gif)
+
 ![](http://i.imgur.com/qLZ8qcp.jpg)
 
 ![](https://i.imgur.com/dVhmUbX.png)
