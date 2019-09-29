@@ -1,7 +1,5 @@
 Denarius Graphics & Media that is free for use by anyone!
 
-![](https://media1.tenor.com/images/daa3791d68558dac3d826d59c5450182/tenor.gif)
-
 ![](http://i.imgur.com/qLZ8qcp.jpg)
 
 ![](https://i.imgur.com/dVhmUbX.png)
@@ -21,6 +19,7 @@ Denarius Graphics & Media that is free for use by anyone!
 [https://www.youtube.com/watch?v=BMSe7Kc6Km0](https://www.youtube.com/watch?v=BMSe7Kc6Km0)
 
 Animated GIFs -
+![](https://i.imgur.com/mP3nAjQ.gif)
 ![](https://i.imgur.com/YQSBj0Z.gif)
 ![](https://i.imgur.com/EJeXLVL.gif)
 ![](https://i.imgur.com/Q1tLIuk.gif)
