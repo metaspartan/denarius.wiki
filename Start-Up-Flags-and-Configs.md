@@ -35,5 +35,7 @@ The current list of available start-up flags for Denarius is as follows:
 * `-txindex`
 * `-enableaccounts`
 * `-staking`
+* `-jupiterlocal`
+* `-jupiterip`
 
 More coming 📦 
